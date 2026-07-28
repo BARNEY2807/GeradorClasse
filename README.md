@@ -1,7 +1,7 @@
-## 🏗️ Gerador de Classes - Automação & Arquitetura .NET
+## Gerador de Classes - Automação & Arquitetura .NET
 Este projeto é uma ferramenta de produtividade robusta desenvolvida em C# / Windows Forms. O sistema automatiza a criação de arquivos de classe (.cs) com encapsulamento completo e realiza a integração automática em projetos externos via manipulação de arquivos XML.
 
-## 🎯 Objetivos de Aprendizado
+## Objetivos de Aprendizado
 O projeto foi estruturado para aplicar conceitos avançados de engenharia de software e automação de tarefas repetitivas:
 
  - Arquitetura em Camadas (BLL): Separação da lógica de negócio da interface visual, garantindo um código modular e testável.
@@ -12,7 +12,7 @@ O projeto foi estruturado para aplicar conceitos avançados de engenharia de sof
 
  - UX com Windows Forms: Implementação de diálogos de sistema (FolderBrowserDialog) para seleção dinâmica de diretórios.
 
-## 🧠 Desafios de Desenvolvimento
+## Desafios de Desenvolvimento
 1. *Automação de Nomenclatura e Clean Code*
 Um dos destaques do projeto é o tratamento rigoroso de strings. O sistema força boas práticas automaticamente:
 
@@ -26,7 +26,7 @@ Além de gerar o arquivo .cs, o projeto possui uma lógica complexa que localiza
 3. *Validação e Segurança (BLL)*
 A camada GeradorClasseBLL foi desenvolvida para atuar como uma barreira de segurança, validando todos os inputs do usuário e tratando possíveis exceções antes que elas cheguem ao sistema de arquivos, evitando corrupção de dados ou erros de execução.
 
-## 💻 Destaque Técnico
+## Destaque Técnico
 O motor de geração produz classes prontas para uso, seguindo o padrão clássico de encapsulamento:
 
 ```
@@ -43,7 +43,7 @@ namespace ProjetoExemplo
     }
 }
 ````
-## 🛠️ Estrutura do Projeto
+## Estrutura do Projeto
 A solução foi organizada seguindo padrões de mercado para separação de conceitos:
 
  - GeradorClasseHM.cs: Camada de interface (Windows Forms) e interação com o usuário.
@@ -54,7 +54,7 @@ A solução foi organizada seguindo padrões de mercado para separação de conc
 
  - Program.cs: Ponto de entrada da aplicação.
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projeto
 *Pré-requisitos*
 
  - Visual Studio (com carga de trabalho de desenvolvimento para desktop .NET).
